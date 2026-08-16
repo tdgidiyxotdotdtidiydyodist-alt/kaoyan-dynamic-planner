@@ -1,0 +1,4 @@
+interface:
+  display_name: "考研动态规划"
+  short_description: "按每日真实进度、正确率和时间动态重排考研任务"
+  default_prompt: "Use $kaoyan-dynamic-planner to initialize or update my exam plan from real progress, verify time-sensitive requirements when needed, and produce an executable next-day plan."
