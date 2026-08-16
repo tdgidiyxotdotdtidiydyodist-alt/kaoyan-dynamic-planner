@@ -1,0 +1,15 @@
+# Personal study state created by the skill
+kaoyan-plan/
+private/
+data/
+
+# Secrets and local environment
+.env
+.env.*
+*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
