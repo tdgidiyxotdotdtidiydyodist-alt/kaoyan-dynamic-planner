@@ -36,7 +36,7 @@ skills/kaoyan-dynamic-planner/
 
 ```text
 请从这个 GitHub 仓库安装 kaoyan-dynamic-planner：
-https://github.com/<你的用户名>/kaoyan-dynamic-planner/tree/main/skills/kaoyan-dynamic-planner
+https://github.com/tdgidiyxotdotdtidiydyodist-alt/kaoyan-dynamic-planner/tree/main/skills/kaoyan-dynamic-planner
 ```
 
 ### 方法二：手动安装
